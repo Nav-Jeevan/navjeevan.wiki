@@ -2,8 +2,9 @@
 
 
 ## Introduction
-	The Nav-Jeevan project provides you the service of healthcare with an experience of a great virtual hospital facility.
-	The Nav-Jeevan project is opened with a view to cure some of the common diseases. This Project aims to provide remedy by asking patients about their problems on a particular disease.
+The Nav-Jeevan project provides you the service of healthcare with an experience of a great virtual hospital facility.
+The Nav-Jeevan project is opened with a view to cure some of the common diseases. This Project aims to provide remedy by asking patients about their problems on a particular disease.
+
 ## Problem in current scenario
 Currently everyone in India is not able to consult doctors for their medical problems, with an aim to provide treatments to everyone in the country, Nav-Jeevan project is established.
 
@@ -35,4 +36,4 @@ List of all the diseases that currently Nav-Jeevan can cure and give remedy
 * List of Disease.
 
 
-Edited by Nikhil.
+
