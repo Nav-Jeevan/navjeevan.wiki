@@ -18,7 +18,7 @@ This project is a service for the entire humanity to overcome some of the common
 ## Maintiners
 Doctors are the core maintainers of this project with respect to provide treatments to the patients.
 
-Aim of Nav-Jeevan
+## Aim of Nav-Jeevan
 List of all the diseases that currently Nav-Jeevan can cure and give remedy
 * Dengue
 * Malaria 
